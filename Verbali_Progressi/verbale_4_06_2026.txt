@@ -1,0 +1,35 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [4/06/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [4 giugno 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [8h, dalle 8.30 alle 14.30]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [addestramento ia e nuove prove per arduino lab]
+- [sistemazione case]
+
+## Problemi riscontrati
+- [difficoltà di comunicazione con arduino uno q]
+- [debolezza case creato con stampante 3D]
+
+## Decisioni prese
+- [creazione di nuove librerie di apprendimento]
+
+## Ore lavorate per membro
+- Matteo: 6h (Software)
+- Lorenzo: 6h (Software)
+- Alessandro: 6h (nuovi addestramenti ia e correzione case)
+- Chakib: 6h (Stesura verbale e adesstramento ia)
+- Giovanni: 6h (Software)
+- Gianluca: 6h (addestramento ia)
+
+## Prossimi passi 
+-  prove di riconoscimento
+- miglioramento di librerie su arduino
+
+## Note aggiuntive
+//

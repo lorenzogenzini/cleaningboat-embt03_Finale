@@ -1,0 +1,33 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [5/06/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [5 giugno 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [8h, dalle 8.30 alle 17.30]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [miglioramento della libreria]
+- [prove di riconoscimento su edge impulse]
+
+## Problemi riscontrati
+- [problemi con la libreria e il codice]
+
+## Decisioni prese
+ ricominciare il progetto su arduino da zero
+
+## Ore lavorate per membro
+- Matteo: 8h (Software)
+- Lorenzo:  assente
+- Alessandro: assente
+- Chakib: 8h (Stesura verbale e monitoraggio)
+- Giovanni: 8h (Software)
+- Gianluca: 8h (aggiornamenti su edge impulse)
+
+## Prossimi passi 
+-  rifare il progetto su arduino
+
+## Note aggiuntive
+//

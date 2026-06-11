@@ -1,0 +1,45 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [19/05/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [19 maggio 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [3.30h, dalle 8.30 alle 12.00]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [Continuato a capire e informarsi per l'utilizzo di arduino LAB e la sua funzione in linux]
+- [Ricerca di dataset di immagini come tappi, bottiglie, lattine, buste, cartacce ]
+- [Inserito le label per ogni rifiuto che si potrebbe trovare all'interno del fiume]
+- [Discusso con il professor Pezzolato, che segue l'attività per eventuali consigli e per gli strumenti che abbiamo a disposizione]
+- [Iniziato a svolgere la Bill Of Material (BOM) di ogni componente che andremo ad utilizzare]
+
+## Problemi riscontrati
+- [Problema con il movimento della telecamera, essendo che il catamarano si muove sull' acqua]
+- [Problema sull'umidità e sulla condensa di gocce d'acqua che limitano la visibiltà della telecamera]
+- [Problema nel comprendere le librerie preimpostate di arduino LAB (ci vuole tempo)]
+
+## Decisioni prese
+- [Per risolvere il problema del movimento su acqua, ci è stato consigliato di effettuare delle prove in una bacinella, costruendo un case         per evitare l'entrata all'interno del circuito dell'acqua. Lo progetteremo con NX SIEMENS]
+- [Deciso di utilizzare un vetro anti-condensa per ovviare al problema di visibilità]
+- [Deciso di utilizzare non utilizzare più autodesk inventor, ma NX SIEMENS per la creazione in 3D del progetto]
+
+## Ore lavorate per membro
+- Matteo: 3.30h (Software)
+- Lorenzo: 3.30h (Preparazione BOM,Addestramento IA)
+- Alessandro: 3.30h (Addestramento IA,Preparazione BOM)
+- Chakib: 3.30h (Addestramento IA, Ricerca immagini)
+- Giovanni: 3.30h (Software)
+- Gianluca: 3.30h (Addestramento IA, Ricerca immagini)
+
+## Prossimi passi
+- Continua ricerca di Immagini
+- Continuo addestramento IA 
+- Ultimazione della BOM
+- Apprendimento completo su Arduino LAB delle librerie e degli esempi
+- Realizzazione del case per la videocamera e di un suo gemello digitale su NX SIEMENS
+- Ultimare l'inserimento di tutte le label
+
+## Note aggiuntive
+//

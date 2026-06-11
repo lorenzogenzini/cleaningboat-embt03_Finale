@@ -1,0 +1,45 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [14/05/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [14 maggio 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [8h, dalle 8.30 alle 12.30 e dalle 13.30 alle 17.30]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [Tirato le somme per la pianificazione del progetto di cleaning boat, sviluppando anche un sito web]
+- [Apprendimento della guida per l'utilizzo di edge impulse per l'addestramento della AI per le immagini]
+- [Installazione del software autodesk inventor per la realizzazione in 3D]
+- [Collegato la videocamera al pc per controllare la risoluzione dell'immagine]
+- [collegato arduino uno Q ad arduino LAB e visualizzato le librerie sul riconoscimento delle immagini tramite AI]
+- [Cercato immagini per addestrare l'AI]
+- [Assegnato vari label ad ogni immagine in base al rifiuto]
+
+## Problemi riscontrati
+- [Sito nuovo, abbiamo tempo per apprendere ed impare ad usarlo correttamente]
+- [Difficoltà nel trovare setup di immagini coerenti per il raggiungimento dell'obbiettivo]
+
+## Decisioni prese
+- [Deciso di ampliare la scelta di immagini scegliendo anche altri materiali oltre alla plastica]
+- [Deciso di utilizzare edge impulse per l'addestramento]
+- [Deciso di utilizzare autodesk inventor per la creazione in 3D del progetto]
+
+## Ore lavorate per membro
+- Matteo: 7h (Software)
+- Lorenzo: 7h (Documentazione Sito,Addestramento IA)
+- Alessandro: 7h (Addestramento IA, Ricerca immagini)
+- Chakib: 7h (Dataset, Ricerca immagini)
+- Giovanni: 7h (Software)
+- Gianluca: 7h (Addestramento IA, Ricerca immagini)
+
+## Prossimi passi
+- Continua ricerca di Immagini
+- Continuo addestramento IA 
+- Creazione della BOM
+- Apprendimento su Arduino LAB delle librerie e degli esempi
+- Apprendimento su Autodesk Inventor per la realizzazione di assiemi in 3D per la stampa
+
+## Note aggiuntive
+//

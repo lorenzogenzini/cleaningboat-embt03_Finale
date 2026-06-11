@@ -1,0 +1,37 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [25/05/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [25 maggio 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [8h, dalle 8.30 alle 17.30]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [Completamento modello 3D del case e relativo consulto con la tutor Irene]
+- [Ricerca dei materiali necessari e invio richiesta per l'acquisto]
+- [Caricamento librerie su arduino uno q e successivi test]
+
+## Problemi riscontrati
+- [Problemi con Edge Impulse]
+- [Problemi di connessione dati dalle licenze per NX]
+
+## Decisioni prese
+- [materiali da acquistare]
+- [struttura del case]
+
+## Ore lavorate per membro
+- Matteo: 8h (Software)
+- Lorenzo: 8h (Cad NX)
+- Alessandro: 8h (Addestramento IA, ricerca materiali)
+- Chakib: 8h (Stesura verbale,ricerca materiali)
+- Giovanni: 8h (Software)
+- Gianluca: 8h (Addestramento IA, studio metodi alternativi)
+
+## Prossimi passi
+- Stampo 3D del case
+- Testing object detection 
+
+## Note aggiuntive
+//

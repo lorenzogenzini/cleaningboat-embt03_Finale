@@ -1,0 +1,40 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [21/05/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [21 maggio 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [4h, dalle 8.30 alle 12.00]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [Continua ricerca di immagini da utilizzare per il machine learning e creazione del dataset]
+- [Finito di inserire le label per i principali rifiuti che si potrebbe trovare all'interno del fiume]
+- [Inizio preparazione ambiente arduino ap lab, in attesa delle librerie]
+- [Continuato a svolgere la Bill Of Material (BOM) di ogni componente che andremo ad utilizzare]
+- [Completamento della ricreazione visuale della telecamera su NX]
+
+## Problemi riscontrati
+- [controllo immagini per inserirle nelle label]
+- [massiccio utilizzo di tempo per ricreare visualmente la telecamera]
+- [parametri inadatti per l'addestramento sul modello yolo]
+
+## Decisioni prese
+- [cambio di programma su cui eseguire l'addestramento]
+- [conferma delle label da utilizare dopo il consulto tecnico del professore pezzolato]
+
+## Ore lavorate per membro
+- Matteo: 4h (software)
+- Lorenzo: 4h (Cad NX)
+- Alessandro: 4h (Addestramento IA, Ricerca immagini)
+- Chakib: 4h (Addestramento IA, Ricerca immagini)
+- Giovanni: 4h (addestramento IA, Ricerca immagini)
+- Gianluca: 4h (Addestramento IA, Ricerca immagini)
+
+## Prossimi passi
+- Preparazione della presentazione privata con i docenti su BOM e specifiche tecniche
+- Miglioramento dell'apprendimento su Edge Impulse 
+
+## Note aggiuntive
+//

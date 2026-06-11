@@ -1,0 +1,37 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [27/05/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [27 maggio 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [8h, dalle 10.30 alle 17.30]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [stampaggio case]
+- [perfezionamento del disegno fatto con NX]
+- [ulteriori addestramenti su edge impulse]
+- [Invio del modulo acquisti]
+
+## Problemi riscontrati
+- [ritardo stampaggio del case al giorno 28]
+- [diminuzione del tempo di lavoro causato dal go for it]
+
+## Decisioni prese
+- [Come perfezionare il case e la migliore chiusura da utilizzare]
+- [Deciso di ottimizzare l'utilizzaro di edge impulse al meglio nei suoi limiti del piano gratuito per ottenere una libreria migliore]
+
+## Ore lavorate per membro
+- Matteo: 4h (Software)
+- Lorenzo: 4h (Cad NX)
+- Alessandro: 4h (consulto e supervisione)
+- Chakib: 4h (Stesura verbale)
+- Giovanni: assente (Software)
+- Gianluca: 4h (Addestramento IA)
+
+## Prossimi passi 
+- Testing object detection 
+
+## Note aggiuntive
+//

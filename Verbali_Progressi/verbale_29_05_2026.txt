@@ -1,0 +1,34 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [29/05/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [29 maggio 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [8h, dalle 8.30 alle 12.30]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [Caricamento della libreria su arduino]
+- [Perfezionamento del case fisico]
+
+## Problemi riscontrati
+- [Case fisico leggermente da modificare]
+- [Problema di comunicazione con la pagina web e arduino]
+
+## Decisioni prese
+ 
+
+## Ore lavorate per membro
+- Matteo: 4h (Software)
+- Lorenzo: 4h (ottimizzazione case fisico)
+- Alessandro: assente
+- Chakib: 4h (Stesura verbale)
+- Giovanni: 4h (Software)
+- Gianluca: 4h (perfezionamento librerie Edge Impuls)
+
+## Prossimi passi 
+- Testing object detection 
+
+## Note aggiuntive
+//

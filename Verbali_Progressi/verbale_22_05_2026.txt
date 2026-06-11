@@ -1,0 +1,40 @@
+# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [22/05/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [22 maggio 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [4h, dalle 8.30 alle 12.30]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [Presentazione privata coi docenti su BOM e specifiche tecniche]
+- [Miglioramento dell'apprendimento dell'IA su Edge Impulse]
+- [Consulto con la tutor Irene sulle tempistiche per la creazione del case tramite stampante 3D]
+
+## Problemi riscontrati
+- [Rallentamento delle attività causato dall'assenza di corrente nell'edificio]
+- [Durata del training dell'IA]
+
+## Decisioni prese
+- [Ottimizzazione dei tempi per la conclusione del progetto entro l'8 giungo]
+- [Scelta della struttura del case]
+- [Ordine materiali per stampante 3D]
+
+## Ore lavorate per membro
+- Matteo: 4h (Software)
+- Lorenzo: 4h (Documentazione sito)
+- Alessandro: 4h (Stesura verbale)
+- Chakib: 4h (Stesura verbale)
+- Giovanni: 4h (Software)
+- Gianluca: 4h (Addestramento IA)
+
+## Prossimi passi
+- Test libreria creata con Edge Impulse
+- Caricamento libreria su Arduino Uno Q
+- Test libreria tramite Arduino
+- Implementazione codice per calcolo angoli dell'immagine
+
+## Note aggiuntive
+//

@@ -1,0 +1,33 @@
+*# ─────────────────────────────────────
+# VERBALE DI SESSIONE — [8/06/2026]
+# ─────────────────────────────────────
+
+## Informazioni generali
+Data:     [8 giugno 2025]
+Presenti: [Alessandro Luchini, Lorenzo Genzini, Giovanni Gianoglio, Matteo Bogdan, Gianluca Fionda, Chakib Ayad]
+Durata:   [8h, dalle 8.30 alle 12.30]
+Luogo:    [Aula 4 ITS]
+
+## Attività svolte
+- [sito e presentazione]
+- [prova di nuovo su arduino lab]
+
+## Problemi riscontrati
+- [problemi con arduino e con il codice]
+
+## Decisioni prese
+- [preparazione per la presentazione]
+
+## Ore lavorate per membro
+- Matteo: 4h (Software)
+- Lorenzo: 4h (Software)
+- Alessandro: 4h (Assistenza complementare)
+- Chakib: 4h (Stesura verbale e monitoraggio)
+- Giovanni: 4h (Software)
+- Gianluca: 4h Assente
+
+## Prossimi passi 
+- 
+
+## Note aggiuntive
+//
